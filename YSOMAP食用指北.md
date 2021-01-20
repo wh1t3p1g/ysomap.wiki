@@ -39,21 +39,32 @@ exit                exit ysomap
 
 #### 生成序列化后的payload
 当你需要使用ysomap生成特定的序列化数据时
+
 第一步：`use payload xxxx` 设置一个payload
+
 第二步：`show options`获得当前payload的配置信息，会提示可以选择的bullet信息
+
 第三步：`use bullet xxxx` 给当前的payload装上子弹（具体能达成的利用方式）
+
 第四步：`show options` 可以看到包括payload和bullet的配置信息
+
 第五步：`set xxx xxx` 设置当前需要配置的内容
+
 第六步：`run` 配置完成后，执行并生成相应的序列化数据
 
 当生成的序列化数据为json或xml时，序列化后的数据将直接打印在终端上；当生成的序列化数据为二进制数据，则会在当前目录生成一个`obj.ser`文件
 
 #### 利用exploit包进行攻击
 当你需要使用ysomap进行攻击时
+
 第一步：`use exploit xxxx` 设置一个exploit
+
 第二步：`show options`获得当前exploit的配置信息，会提示需要设置payload或其他配置
+
 第三步：如果需要设置payload，过程参考上面的步骤；
+
 第四步：如果不需要设置其他payload，或其他设置已经设置完成 `set xxx xxx` 设置当前需要配置的内容
+
 第五步：`run` 配置完成后，执行并进行相应的攻击
 
 ## #4 使用范例
