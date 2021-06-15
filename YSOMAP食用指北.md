@@ -15,16 +15,17 @@ ysomap共有两个用途：
 当前版本支持以下命令,且当前版本支持tab键补全命令
 ```
 ysomap > help
-[help]
 help                print this message
 list <type>         list exploits, bullets and payloads
 use <type> <name>   choose a exploit/payload/bullet
 set <key> <value>   set exploit/bullet's arguments
 run                 run current session
-show options        show payload/bullet/exploit details
+show <type>         show payload/bullet/exploit details
 clear               clear current sessions
+session [c|i]       recover to a session or create a new session
 sessions            print current running exploit sessions
-kill <ids/all>      kill sessions, like 'kill 1 2 3' or 'kill all'
+stop                stop current session
+kill [uuid|all]     kill sessions, like 'kill uuid' or 'kill all'
 exit                exit ysomap
 ```
 其中以下命令：
@@ -32,8 +33,9 @@ exit                exit ysomap
 - use <type> <name> 设置当前需要使用的exploit/payload/bullet
 - set <key> <value> 设置当前的配置
 - run 进行攻击或生成payload
+- session session管理，1. session create 创建一个新的session 2. session insert uuid 恢复到指定uuid的session
 - sessions 查看当前运行的sessions
-- kill <ids/all> 清除指定id的session
+- kill <uuid/all> 清除指定uuid的session
 
 接下来，介绍以下两种流程
 
