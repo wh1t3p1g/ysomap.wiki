@@ -37,6 +37,9 @@ exit                exit ysomap
 - sessions 查看当前运行的sessions
 - kill <uuid/all> 清除指定uuid的session
 
+Updated:
+modify SerialVersionUID, like set serialVersionUID oldUID1:newUID1;-8137949907733646644:-2491254866810955844
+
 接下来，介绍以下两种流程
 
 #### 生成序列化后的payload
