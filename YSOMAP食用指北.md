@@ -39,7 +39,16 @@ exit                exit ysomap
 
 Updated:
 
-modify SerialVersionUID, like set serialVersionUID oldUID1:newUID1;-8137949907733646644:-2491254866810955844
+设置特殊的key
+
+1. serialVersionUID 用于修改uid
+`set serialVersionUID oldUID1:newUID1;-8137949907733646644:-2491254866810955844`
+2. serializeType 用于修改序列化器类型
+`set serializeType xxx`
+3. encoder 用于添加编码器，目前只支持base64
+`set encoder base64`
+4. output 用于修改最后生成内容的输出位置，支持console和file两种
+`set output console/file`
 
 接下来，介绍以下两种流程
 
